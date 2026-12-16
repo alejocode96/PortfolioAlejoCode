@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Fuentes (instaladas con npm, se sirven desde el propio sitio) */
+@import "@fontsource/anton";
+@import "@fontsource-variable/caveat";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+/* Modo oscuro por clase: dark: se activa cuando <html> tiene .dark */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Escritorio bajito (por ejemplo 1366 × 768): short: oculta detalles para que todo quepa */
+@custom-variant short (@media (min-width: 64rem) and (max-height: 700px));
+
+/* ===== 1. Tokens de color: modo claro ===== */
+:root {
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --ink: #111318;
+  --soft: #454b58;
+  --mute: #6b7180;
+  --line: #dfe2e8;
+  --accent: #2563eb;
+  --glow: rgb(37 99 235 / 0.18);
+  --bits: rgb(0 0 0 / 0.16);
+  --giant-top: #bcd3fb;
+  --giant-bottom: #e6eefc;
+  --photo-filter: saturate(0.92) contrast(1.03);
+}
+
+/* ===== 2. Tokens de color: modo oscuro ===== */
+.dark {
+  --bg: #09090b;
+  --panel: #141418;
+  --ink: #f3f4f6;
+  --soft: #b4b8c2;
+  --mute: #858a95;
+  --line: #25262c;
+  --accent: #3b82f6;
+  --glow: rgb(59 130 246 / 0.3);
+  --bits: rgb(255 255 255 / 0.09);
+  --giant-top: #2049b8;
+  --giant-bottom: #101c46;
+  --photo-filter: contrast(1.06) brightness(0.97);
+  color-scheme: dark;
+}
+
+/* ===== 3. Tema de Tailwind: convierte los tokens en clases ===== */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-bits: var(--bits);
+  --color-giant-top: var(--giant-top);
+  --color-giant-bottom: var(--giant-bottom);
+}
+
+@theme {
+  --font-poster: "Anton", "Arial Narrow", Impact, sans-serif;
+  --font-script: "Caveat Variable", "Segoe Script", cursive;
+  --font-display: "Space Grotesk Variable", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --ease-out-soft: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+/* ===== 5. Base ===== */
+body {
+  @apply bg-bg font-sans text-ink antialiased transition-colors duration-500;
+  overflow-x: clip;
+}
