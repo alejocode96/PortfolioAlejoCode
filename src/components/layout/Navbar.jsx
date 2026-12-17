@@ -7,7 +7,7 @@ export default function Navbar({ items = navigationHomeItems }) {
         <nav>
             <div>
                 <a href='#'>
-                    <img src={logo} alt="Inicio · Alejandro Galeano" className="h-[35px] w-auto" />
+                    <img src={logo} alt="Inicio · Alejandro Galeano" className="h-[42px] w-auto" />
                 </a>
 
                 <ul>

@@ -3,7 +3,7 @@ const BITS = Array.from({ length: 9000 }, () => (Math.random() < 0.5 ? '0 ' : '1
 
 export default function BinaryGrid() {
     return (
-        <div aria-hidden="true">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden font-mono text-sm/[15.75px] tracking-[1px] break-all text-bits [mask-image:linear-gradient(to_bottom,rgb(0_0_0/.55),#000_13%,#000_50%,transparent_90%)]">
             {BITS}
         </div>
     )
