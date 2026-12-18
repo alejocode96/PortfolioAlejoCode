@@ -10,7 +10,7 @@
 /* Modo oscuro por clase: dark: se activa cuando <html> tiene .dark */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Escritorio bajito (por ejemplo 1366 × 768): short: oculta detalles para que todo quepa */
+/* Escritorio bajito (por ejemplo 1366 × 768): short: reduce espacios para que todo quepa */
 @custom-variant short (@media (min-width: 64rem) and (max-height: 700px));
 
 /* ===== 1. Tokens de color: modo claro ===== */

@@ -29,7 +29,7 @@ export default function HeroFacts() {
             <Fact value="04">áreas: desarrollo, datos, automatización e IA</Fact>
             <Fact value="NODO" small>formador de profesionales en NODO – EAFIT</Fact>
 
-            <ul className="flex flex-wrap gap-1.5 short:hidden">
+            <ul className="flex flex-wrap gap-1.5">
                 {STACK.map((tech) => (
                     <li key={tech} className="rounded-full border border-line bg-panel/70 px-2.25 py-1.25 font-mono text-[11px] font-medium text-soft">{tech}</li>
                 ))}

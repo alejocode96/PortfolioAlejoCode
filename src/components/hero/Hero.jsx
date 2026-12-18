@@ -7,7 +7,7 @@ import HeroPhoto from "./HeroPhoto.jsx"
 
 export default function Hero() {
     return (
-        <header className="relative isolate h-svh min-h-125 overflow-hidden lg:min-h-155 bg-[radial-gradient(48%_55%_at_50%_60%,var(--glow),transparent_72%)]">
+        <header className="relative isolate h-svh min-h-125 overflow-hidden lg:min-h-155 bg-[radial-gradient(40%_55%_at_50%_60%,var(--glow),transparent_72%)]">
             {/* 1 · Fondo de ceros y unos */}
             <BinaryGrid />
             {/* 2 · Palabra gigante, detrás de la foto */}
