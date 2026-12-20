@@ -10,6 +10,14 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <!-- Tema antes de pintar: evita el destello claro al recargar en modo oscuro -->
+  <script>
+    const guardado = localStorage.getItem('theme')
+    const prefiereOscuro = matchMedia('(prefers-color-scheme: dark)').matches
+    if (guardado === 'dark' || (!guardado && prefiereOscuro)){
+    document.documentElement.classList.add('dark')
+    }
+  </script>
 </head>
 
 <body>
