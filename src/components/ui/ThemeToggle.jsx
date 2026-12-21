@@ -23,7 +23,7 @@ export default function ThemeToggle({ variant = 'switch' }) {
 
     // Escritorio: interruptor con un círculo que se desliza
     return (
-        <button type='button' onClick={toggleTheme} aria-label={label} className='relative flex h-8 w-20 shrink-0 cursor-pointer rounded-full border border-zinc-300 bg-zinc-200 transition-colors duration-300 hover:bg-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:bg-zinc-800'>
+        <button type='button' onClick={toggleTheme} aria-label={label} className='relative flex h-8 w-20 shrink-0 cursor-pointer rounded-full border border-zinc-900/10 bg-white/40 shadow-[inset_0_1px_0_rgb(255_255_255/.7)] backdrop-blur-[2px] transition-colors duration-300 hover:bg-white/70 dark:border-white/10 dark:bg-white/[.04] dark:shadow-[inset_0_1px_0_rgb(255_255_255/.08)] dark:hover:bg-white/10'>
             <span className={`absolute top-1 left-0 grid size-6 place-items-center rounded-full bg-white shadow transition-transform duration-300 ${isDark ? 'translate-x-12' : 'translate-x-2'}`}>
                 {isDark ? <Moon className="size-3 text-blue-400" /> : <Sun className="size-3 text-amber-500" />}
             </span>

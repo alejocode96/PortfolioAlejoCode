@@ -24,12 +24,12 @@ export default function Navbar({ items = navigationHomeItems }) {
         <nav className="absolute inset-x-0 top-0 z-20 flex justify-center px-4 py-2.5 sm:px-6 motion-safe:hero-out:animate-drop-out">
             <div className="flex w-[98%] items-center justify-between pt-1">
                 <a href="#" className="motion-safe:animate-drop motion-safe:[animation-delay:.2s]">
-                    <img src={logo} alt="Inicio · Alejandro Galeano" className="h-9 w-auto object-contain [mask-image:linear-gradient(to_bottom,#000_90%,transparent_95%)]" />
+                    <img src={logo} alt="Inicio · Alejandro Galeano" className="h-7 w-auto object-contain [mask-image:linear-gradient(to_bottom,#000_90%,transparent_95%)]" />
                 </a>
 
                 {/* Tableta y escritorio: píldora con los enlaces */}
                 <div className="hidden md:block motion-safe:animate-drop motion-safe:[animation-delay:.3s]">
-                    <ul className="flex items-center gap-6 rounded-3xl border border-zinc-300 bg-zinc-300/30 px-6 py-2 backdrop-blur-2xl lg:gap-10 lg:px-10 dark:border-zinc-800 dark:bg-zinc-900">
+                    <ul className="flex items-center gap-6 rounded-3xl border border-zinc-900/10 bg-white/40 px-6 py-2 shadow-[inset_0_1px_0_rgb(255_255_255/.7),0_8px_24px_-12px_rgb(0_0_0/.2)] backdrop-blur-[2px] lg:gap-10 lg:px-10 dark:border-white/10 dark:bg-white/[.04] dark:shadow-[inset_0_1px_0_rgb(255_255_255/.08),0_8px_24px_-12px_rgb(0_0_0/.6)]">
                         {items.map((item) => (
                             <li key={item.href}>
                                 <a href={item.href} className="text-sm font-medium text-gray-400 transition-colors duration-200 hover:text-zinc-700 dark:text-zinc-600 dark:hover:text-zinc-400" >

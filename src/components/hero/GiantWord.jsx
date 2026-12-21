@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const WORDS = ['Desarrollo', 'Automatizo', 'Analizo', 'Enseño']
+const WORDS = ['Desarrollo', 'Automatizo', 'Analizo', 'Capacito']
 
 // Palabra gigante detrás de la foto. Es decorativa: el lector de pantalla la salta
 export default function GiantWord() {
