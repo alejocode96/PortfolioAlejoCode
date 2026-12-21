@@ -30,7 +30,7 @@ export default function HeroIntro() {
                 <a href="#mySoluctionSection" className="inline-flex items-center gap-2.5 rounded-[10px] bg-ink px-5 py-3 text-[15px] font-semibold text-bg transition duration-300 ease-out-soft hover:-translate-y-0.5 hover:shadow-[0_12px_26px_-12px_var(--accent)]">
                     Ver proyectos <ArrowDown size={16} />
                 </a>
-                <a href="#contactSection" className="hidden items-center rounded-[10px] border border-line bg-panel/75 px-5 py-3 text-[15px] font-semibold backdrop-blur-sm transition duration-300 ease-out-soft hover:-translate-y-0.5 lg:inline-flex"
+                <a href="#contactSection" className="hidden items-center rounded-[10px] border border-line bg-panel/75 px-5 py-3 text-[15px] font-semibold backdrop-blur-sm transition duration-300 ease-out-soft hover:-translate-y-0.5 hover:shadow-[0_12px_26px_-12px_var(--accent)] lg:inline-flex"
                 >Hablemos</a>
             </div>
 
