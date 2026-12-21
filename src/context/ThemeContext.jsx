@@ -4,7 +4,7 @@ const ThemeContext = createContext()
 
 // Envuelve la app: todo lo que está adentro puede leer y cambiar el tema
 export function ThemeProvider({ children }) {
-    //El script de index.html ya puso (o no) la clase .dark: partimos de ahí)
+    // El script de index.html ya puso (o no) la clase .dark: partimos de ahí
     const [theme, setTheme] = useState(() =>
         document.documentElement.classList.contains('dark') ? 'dark' : 'light',
     )

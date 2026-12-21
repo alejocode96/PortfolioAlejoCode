@@ -8,7 +8,7 @@ export default function ThemeToggle({ variant = 'switch' }) {
     const isDark = theme === 'dark'
     const label = isDark ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'
 
-    //Celular y tableta: botón cuadrado con el icono que gira al pasar el ratón
+    // Celular y tableta: botón cuadrado con el ícono que gira al pasar el ratón
     if (variant === 'icon') {
         return (
             <IconButton label={label} onClick={toggleTheme}>
@@ -21,7 +21,7 @@ export default function ThemeToggle({ variant = 'switch' }) {
         )
     }
 
-    // Escritorio: interruptor con un circulo que se desliza
+    // Escritorio: interruptor con un círculo que se desliza
     return (
         <button type='button' onClick={toggleTheme} aria-label={label} className='relative flex h-8 w-20 shrink-0 cursor-pointer rounded-full border border-zinc-300 bg-zinc-200 transition-colors duration-300 hover:bg-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:bg-zinc-800'>
             <span className={`absolute top-1 left-0 grid size-6 place-items-center rounded-full bg-white shadow transition-transform duration-300 ${isDark ? 'translate-x-12' : 'translate-x-2'}`}>
