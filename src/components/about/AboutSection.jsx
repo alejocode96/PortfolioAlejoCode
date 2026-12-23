@@ -8,7 +8,7 @@ export default function AboutSection() {
     const active = 0
 
     return (
-        <section id="aboutSection">
+        <section id="aboutSection" className='grid gap-[clamp(48px,7vw,96px)] px-[max(16px,5vw)] pt-[clamp(72px,9vw,128px)] pb-[clamp(96px,12vw,160px)]'>
             {/* 1 · Encabezado: etiqueta, título, presentación y datos */}
             <AboutHeader />
 
