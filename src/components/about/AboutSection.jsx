@@ -13,7 +13,7 @@ export default function AboutSection() {
             <AboutHeader />
 
             {/* 2 · Dos columnas: el contador fijo a la izquierda y las tarjetas a la derecha */}
-            <div className='grid gap-[clamp(28px,5vw,88px)] split:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] split:gap-[clamp(24px,3vw,48px)]'>
+            <div className='grid gap-[clamp(28px,5vw,88px)] split:grid-cols-[minmax(0,.72fr)_minmax(0,1.28fr)] split:gap-[clamp(24px,3vw,48px)]'>
                 <ChapterCounter active={active} />
                 <div className='grid content-start gap-4'>
                     {chapters.map((chapter, index) => (
