@@ -17,7 +17,7 @@ export default function AboutSection() {
                 <ChapterCounter active={active} />
                 <div className='grid content-start gap-4'>
                     {chapters.map((chapter, index) => (
-                        <ChapterCard key={chapter.name} chapter={chapter} index={index} />
+                        <ChapterCard key={chapter.name} chapter={chapter} index={index} active={index === active} />
                     ))}
                 </div>
             </div>
