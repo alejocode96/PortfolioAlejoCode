@@ -17,25 +17,27 @@ export default function ChapterCard({ chapter, index, active }) {
             </p>
 
             {/* Los capítulos con puntos muestran una lista; el de herramientas, sus grupos */}
+            {/* Con exactamente 3 puntos y pantalla ancha, van en 3 columnas */}
             {chapter.points && (
-                <ul>
+                <ul className={`grid gap-2.5 min-[601px]:grid-cols-2 ${chapter.points.length === 3 ? 'min-[1280px]:grid-cols-3' : ''}`}>
                     {chapter.points.map(([strong, rest]) => (
-                        <li key={strong}>
-                            <b>{strong}</b>
+                        <li key={strong} className="rounded-2xl border border-line bg-bg-2 px-4.5 py-4 text-[clamp(15.5px,1.1vw,17px)] leading-[1.55] text-soft before:mb-2.5 before:block before:h-0.75 before:w-5.5 before:rounded-full before:bg-accent">
+                            <b className="font-semibold text-ink">{strong}</b>
                             {rest}
                         </li>
                     ))}
                 </ul>
             )}
 
+            {/* Cada grupo: en el celular, nombre arriba y herramientas abajo; en escritorio, dos columnas */}
             {chapter.tools && (
-                <div>
+                <div className="grid gap-2.5">
                     {chapter.tools.map((row) => (
-                        <div key={row.group}>
-                            <span>{row.group}</span>
-                            <ul>
+                        <div key={row.group} className="grid items-center gap-2 rounded-2xl border border-line bg-bg-2 px-4 py-3.5 split:grid-cols-[170px_minmax(0,1fr)] split:gap-3">
+                            <span className="font-mono text-[11px] font-medium tracking-[.1em] text-mute uppercase">{row.group}</span>
+                            <ul className="flex flex-wrap gap-2">
                                 {row.items.map((tool) => (
-                                    <li key={tool}>{tool}</li>
+                                    <li key={tool} className="rounded-full border border-line bg-panel px-3 py-1.75 ont-mono text-[12.5px] font-medium whitespace-nowrap text-soft">{tool}</li>
                                 ))}
                             </ul>
                         </div>
